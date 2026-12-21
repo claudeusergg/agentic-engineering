@@ -66,11 +66,11 @@ python3 scripts/validate_skill.py skills
 
 - `description` is 60 characters or less and ends with a period.
 - The procedure names no specific product, so it stays model-neutral. A test enforces this.
-- Credit the human author first (`author:`). Replace the `TODO` before publishing.
+- Credit the human author first (`author:`): `karolisg, Hermes Agent`.
 - Every `references/...` path in SKILL.md must exist. The validator checks this.
 
 ## Status and known gaps
 
 - Version 0.1.0. Not yet published to GitHub. Not yet tested in a live install.
 - Sources were collected on 21 December 2026. See `skills/agentic-engineering/references/sources.md` for gaps.
-- No LICENSE file yet. TODO: add one (MIT is declared in the SKILL.md frontmatter).
+- Licensed under MIT. See the `LICENSE` file.

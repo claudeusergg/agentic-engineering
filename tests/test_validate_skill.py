@@ -198,5 +198,16 @@ class TestModelNeutral(unittest.TestCase):
         self.assertIn("## Works With Any AI Agent", REAL_SKILL.read_text(encoding="utf-8"))
 
 
+class TestReleaseHygiene(unittest.TestCase):
+    def test_no_placeholder_author(self):
+        self.assertNotIn("TODO", REAL_SKILL.read_text(encoding="utf-8"))
+        self.assertIn("author: karolisg, Hermes Agent", REAL_SKILL.read_text(encoding="utf-8"))
+
+    def test_license_file_is_mit_with_holder(self):
+        lic = (ROOT / "LICENSE").read_text(encoding="utf-8")
+        self.assertTrue(lic.startswith("MIT License"))
+        self.assertIn("Copyright (c) 2026 karolisg", lic)
+
+
 if __name__ == "__main__":
     unittest.main()

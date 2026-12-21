@@ -2,7 +2,7 @@
 name: agentic-engineering
 description: "Disciplined coding-agent work: specs, tests, and review."
 version: 0.1.0
-author: TODO (human author name), Hermes Agent
+author: karolisg, Hermes Agent
 license: MIT
 platforms: [linux, macos, windows]
 metadata:

@@ -178,5 +178,25 @@ class TestErrorPaths(unittest.TestCase):
             self.assertTrue(any("period" in e for e in v.validate(p)))
 
 
+class TestModelNeutral(unittest.TestCase):
+    """The procedure must not depend on one vendor's product."""
+
+    VENDOR_TERMS = ["claude", "codex", "cursor", "gemini", "copilot", "opencode", "windsurf", "chatgpt", "gpt-"]
+
+    def _section(self, title):
+        text = REAL_SKILL.read_text(encoding="utf-8")
+        start = text.index(f"## {title}")
+        nxt = text.find("\n## ", start + 1)
+        return text[start:nxt if nxt != -1 else len(text)].lower()
+
+    def test_procedure_has_no_vendor_names(self):
+        body = self._section("Procedure") + self._section("Pitfalls") + self._section("Verification") + self._section("Quick Reference")
+        for term in self.VENDOR_TERMS:
+            self.assertNotIn(term, body, f"vendor term '{term}' in core procedure")
+
+    def test_any_agent_section_exists(self):
+        self.assertIn("## Works With Any AI Agent", REAL_SKILL.read_text(encoding="utf-8"))
+
+
 if __name__ == "__main__":
     unittest.main()

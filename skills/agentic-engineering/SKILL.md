@@ -34,6 +34,16 @@ Don't use for:
 - The project's test command. Find it in the README, `package.json`, `pyproject.toml`, `Makefile`, or CI config. If none exists, say so and ask before inventing one.
 - No API keys or extra packages are needed by this skill itself.
 
+## Works With Any AI Agent
+
+The procedure uses no tool names. Any model or agent can follow it:
+
+- **Agents that load SKILL.md files** (Hermes and similar): load this skill and follow the Procedure.
+- **Agents with a rules file** (for example `AGENTS.md`, `CLAUDE.md`, `.cursorrules`, or a system prompt): copy the Quick Reference and the Procedure into that file, and link the references folder.
+- **Chat-only models with no file access**: paste the Quick Reference and Procedure into the conversation, and ask the user to run the test and lint commands and paste the output back.
+
+Use whichever shell or test tool the project already has. Do not assume a specific product.
+
 ## How to Run
 
 Follow the Procedure below. Load the reference files only when needed:
@@ -68,7 +78,7 @@ Follow the Procedure below. Load the reference files only when needed:
 - **Agents say "done" too early.** Without a test that fails first, an agent may declare success on broken code. Require the test output, not a claim.
 - **Large unreviewed diffs.** Splitting work into several small reviewed changes is faster for reviewers and easier to roll back.
 - **Trusting generated PR text.** Agents write convincing descriptions. Read and correct them before submitting.
-- **Plan mode is not a substitute for tests.** A plan can be wrong. Tests catch what the plan misses.
+- **A written plan is not a substitute for tests.** A plan can be wrong. Tests catch what the plan misses.
 - **Context overload.** Give the agent only the files and rules it needs. Too much noisy context lowers quality.
 - **Junior developers.** The practice rewards strong fundamentals. Do not use the agent to skip learning the code.
 - **Sources are dated.** Model names, tool features, and survey numbers change. Check `references/sources.md` before quoting any figure.

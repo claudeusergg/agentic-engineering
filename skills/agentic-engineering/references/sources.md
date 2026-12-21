@@ -26,11 +26,13 @@ Note: the Superconductor survey page and the Juraj and Spence posts were fetched
 
 ## Repositories (GitHub stars at collection time)
 
+Matt Pocock's `mattpocock/skills` was cloned and read only for comparison while building this repo. None of its text or structure is used in this skill, and it is not a source.
+
+
 Star counts are a popularity signal only, not a quality measure.
 
 - shanraisshan/claude-code-best-practice: about 74.6k stars.
 - addyosmani/agent-skills: about 126k stars. "Production-grade engineering skills for AI coding agents."
-- mattpocock/skills: see `README` in that repository.
 - keyuchen21/agentic-engineering-handbook: about 627 stars.
 - Siddhant-K-code/agentic-engineering-guide: about 178 stars.
 - swingerman/engineer: about 171 stars. "Disciplined Agentic Engineering" methodology kit for Claude Code.

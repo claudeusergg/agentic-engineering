@@ -8,7 +8,7 @@ platforms: [linux, macos, windows]
 metadata:
   hermes:
     tags: [Engineering, Agentic Engineering, Coding Agents, Testing, Code Review]
-    related_skills: [feedback-led-agent-engineering, deliberate-engineering, test-driven-development, requesting-code-review]
+    related_skills: [test-driven-development, requesting-code-review]
 ---
 
 # Agentic Engineering

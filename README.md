@@ -14,7 +14,7 @@ and needs no API keys.
 Once this repo is on GitHub:
 
 ```bash
-hermes skills install https://github.com/<OWNER>/agentic-engineering/tree/main/skills/agentic-engineering
+hermes skills install https://github.com/<claudeusergg>/agentic-engineering/tree/main/skills/agentic-engineering
 ```
 
 Start a new session afterwards, because the skill list loads at session start.
